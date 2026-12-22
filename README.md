@@ -14,10 +14,10 @@ own `manifest.csv` / `manifest.json`.
 Photos are grouped by type, then district, then place/hotel slug:
 
 ```
-places/<district>/<slug>/01-<hash>-1200.webp
-places/<district>/<slug>/01-<hash>-600.webp
-hotels/<district>/<slug>/01-<hash>-1200.webp
-hotels/<district>/<slug>/01-<hash>-600.webp
+places/<district>/<slug>/01-1200.webp
+places/<district>/<slug>/01-600.webp
+hotels/<district>/<slug>/01-1200.webp
+hotels/<district>/<slug>/01-600.webp
 manifest.csv
 manifest.json
 ```
@@ -33,7 +33,7 @@ manifest.json
 ## Usage
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/<district>/<slug>/01-<hash>-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/<district>/<slug>/01-1200.webp
 ```
 
 Store only the repository name and relative path in your database,
