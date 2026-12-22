@@ -1,34 +1,41 @@
 # Royal-Travel-Guide-Photos-Sylhet
 
-সিলেট বিভাগের places ও hotels-এর ছবি — Royal Travel Guide প্লাগইনের asset library
-(Rafin Tours, https://www.rafintours.com)।
-মূল repo: `Royal-Technologies/Royal-Travel-Guide-Photos` (সব বিভাগের মিলিত manifest ওখানে)।
+Photos of places and hotels in the Sylhet division, part of the
+[Royal Travel Guide Photos](https://github.com/Royal-Technologies/Royal-Travel-Guide-Photos)
+asset library maintained by Royal Technologies for the Royal Travel
+Guide plugin — reusable by any website, app, or service.
 
-## গঠন
+The main index repository holds the combined manifest and the full
+documentation. This repository holds the photos for Sylhet division plus its
+own `manifest.csv` / `manifest.json`.
 
-প্রতিটা place/hotel-এর ছবি তার নিজের নামের (slug) ফোল্ডারে:
+## Structure
+
+Photos are grouped by type, then district, then place/hotel slug:
 
 ```
-places/<slug>/01-<hash>-1200.webp
-places/<slug>/01-<hash>-600.webp
-hotels/<slug>/01-<hash>-1200.webp
-hotels/<slug>/01-<hash>-600.webp
+places/<district>/<slug>/01-<hash>-1200.webp
+places/<district>/<slug>/01-<hash>-600.webp
+hotels/<district>/<slug>/01-<hash>-1200.webp
+hotels/<district>/<slug>/01-<hash>-600.webp
 manifest.csv
 manifest.json
 ```
 
-- বড় ছবি: সবচেয়ে বড় দিক সর্বোচ্চ 1200px, WebP optimize করা।
-  আসল ছবি 1200px-এর বেশি হলে অনুপাত ঠিক রেখে ছোট করা হবে,
-  ছোট ছবি বড় করা হবে না।
-- Thumbnail: সবচেয়ে বড় দিক সর্বোচ্চ 600px, WebP।
-- ছবি বদলালে overwrite নয়, নতুন hash-এ নতুন ফাইল।
-- প্রতিটা ছবির source ও license manifest-এ থাকবে।
+- **Large** (`-1200.webp`): longest side at most 1200px, WebP.
+  Larger originals are shrunk keeping aspect ratio; smaller ones
+  are never upscaled.
+- **Thumbnail** (`-600.webp`): longest side at most 600px, WebP.
+- Up to 6 photos per place/hotel, numbered `01`–`06`.
+- A changed photo gets a new hash and a new file — never overwritten.
+- Every photo records its source and license in the manifest.
 
-## ব্যবহার
+## Usage
 
 ```
-https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/<slug>/01-<hash>-1200.webp
+https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/<district>/<slug>/01-<hash>-1200.webp
 ```
 
-প্লাগইনের ডাটাবেসে পুরো URL নয়, শুধু repo-র নাম আর relative path
-রাখতে হবে; URL বানানো হবে base URL setting/filter থেকে।
+Store only the repository name and relative path in your database,
+and build URLs from one base-URL setting, so the CDN or domain can
+change later without updating stored URLs.
