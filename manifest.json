@@ -748,6 +748,28 @@
   "height": "457"
  },
  {
+  "entry_id": "p000626",
+  "wp_id": 1148,
+  "type": "places",
+  "slug": "rema-kalenga-reserved-forest",
+  "district": "Habiganj",
+  "division": "Sylhet",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "path_large": "places/habiganj/rema-kalenga-reserved-forest/01-1200.webp",
+  "path_thumb": "places/habiganj/rema-kalenga-reserved-forest/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/habiganj/rema-kalenga-reserved-forest/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/habiganj/rema-kalenga-reserved-forest/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Blue_sky_in_Rema_Kalenga_reserved_forest.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Atiqul Hoque Atik",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:Blue_sky_in_Rema_Kalenga_reserved_forest.jpg",
+  "alt_bn": "রেমা-কালেঙ্গা অভয়ারণ্য",
+  "width": 1200,
+  "height": 900
+ },
+ {
   "entry_id": "p000650",
   "wp_id": "1175",
   "type": "places",
@@ -5132,7 +5154,7 @@
   "slug": "madani-chattar-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 1,
+  "image_no": "1",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/madani-chattar-sylhet/01-1200.webp",
   "path_thumb": "places/sylhet/madani-chattar-sylhet/01-600.webp",
@@ -5144,8 +5166,8 @@
   "credit": "Jishnu Kumar Das",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Madani_chattar%2C_Nayasarak%2C_Sylhet.jpg",
   "alt_bn": "মাদানি চত্বর",
-  "width": 716,
-  "height": 960
+  "width": "716",
+  "height": "960"
  },
  {
   "entry_id": "p002148",
@@ -5154,7 +5176,7 @@
   "slug": "madani-chattar-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 2,
+  "image_no": "2",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/madani-chattar-sylhet/02-1200.webp",
   "path_thumb": "places/sylhet/madani-chattar-sylhet/02-600.webp",
@@ -5166,8 +5188,8 @@
   "credit": "Jishnu Kumar Das",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Madani_chattar%2C_Nayasarak%2C_Sylhet_image_2.jpg",
   "alt_bn": "মাদানি চত্বর",
-  "width": 716,
-  "height": 960
+  "width": "716",
+  "height": "960"
  },
  {
   "entry_id": "p002148",
@@ -5176,7 +5198,7 @@
   "slug": "madani-chattar-sylhet",
   "district": "Sylhet",
   "division": "Sylhet",
-  "image_no": 3,
+  "image_no": "3",
   "repo": "Royal-Travel-Guide-Photos-Sylhet",
   "path_large": "places/sylhet/madani-chattar-sylhet/03-1200.webp",
   "path_thumb": "places/sylhet/madani-chattar-sylhet/03-600.webp",
@@ -5188,8 +5210,8 @@
   "credit": "Jahangir Rayhan",
   "credit_url": "https://commons.wikimedia.org/wiki/File:Madani_Chattar%2C_Sylhet._Uploaded_by_Jahangir_Rayhan.jpg",
   "alt_bn": "মাদানি চত্বর",
-  "width": 1200,
-  "height": 701
+  "width": "1200",
+  "height": "701"
  },
  {
   "entry_id": "p000457",
@@ -5608,6 +5630,28 @@
   "alt_bn": "পান্থুমাই ঝর্ণা",
   "width": "1067",
   "height": "1200"
+ },
+ {
+  "entry_id": "p000621",
+  "wp_id": 1143,
+  "type": "places",
+  "slug": "rangpani-sylhet",
+  "district": "Sylhet",
+  "division": "Sylhet",
+  "image_no": 1,
+  "repo": "Royal-Travel-Guide-Photos-Sylhet",
+  "path_large": "places/sylhet/rangpani-sylhet/01-1200.webp",
+  "path_thumb": "places/sylhet/rangpani-sylhet/01-600.webp",
+  "url_large": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/rangpani-sylhet/01-1200.webp",
+  "url_thumb": "https://cdn.jsdelivr.net/gh/Royal-Technologies/Royal-Travel-Guide-Photos-Sylhet@main/places/sylhet/rangpani-sylhet/01-600.webp",
+  "source_url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%E0%A6%B0%E0%A6%BE%E0%A6%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF.jpg",
+  "source_domain": "upload.wikimedia.org",
+  "license": "CC BY-SA 4.0",
+  "credit": "Sultan Mahmud Sunny",
+  "credit_url": "https://commons.wikimedia.org/wiki/File:%E0%A6%B0%E0%A6%BE%E0%A6%82%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF.jpg",
+  "alt_bn": "রাংপানি",
+  "width": 1200,
+  "height": 675
  },
  {
   "entry_id": "p000623",
